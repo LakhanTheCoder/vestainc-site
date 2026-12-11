@@ -1,0 +1,14 @@
+<%# params: ctaTitle, ctaLead (optional), ctaWord %>
+<section class="cta-band">
+  <div class="cta-word" aria-hidden="true"><%= typeof ctaWord !== 'undefined' ? ctaWord : 'VESTA' %></div>
+  <div class="wrap">
+    <p class="eyebrow">CONTACT — お問い合わせ</p>
+    <h2 class="cta-title"><%- ctaTitle %></h2>
+    <p class="cta-lead"><%- ctaLead %></p>
+    <div class="btns">
+      <a class="btn btn-flame" href="/contact/?type=inquiry">お問い合わせ <i>→</i></a>
+      <a class="btn btn-ghost-w" href="/contact/?type=document">資料請求 <i>→</i></a>
+    </div>
+    <p class="cta-tel">TEL <a href="tel:0363873629"><%= TEL %></a> / 平日 10:00 - 19:00</p>
+  </div>
+</section>

@@ -1,0 +1,10 @@
+{
+  "name": "vestainc-site",
+  "version": "1.0.0",
+  "description": "Local Node.js/Express recreation of https://vestainc.jp (ヴェスタ株式会社)",
+  "main": "server.js",
+  "scripts": { "start": "node server.js" },
+  "license": "UNLICENSED",
+  "private": true,
+  "dependencies": { "ejs": "^3.1.10", "express": "^4.19.2" }
+}

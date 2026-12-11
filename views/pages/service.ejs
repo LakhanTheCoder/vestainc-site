@@ -1,0 +1,98 @@
+<%- include('../partials/head') %>
+<section class="page-hero">
+  <div class="wrap">
+    <h1 class="mincho big"><%= s.heroTitle[0] %><br><span class="fl"><%= s.heroTitle[1] %></span></h1>
+    <p class="eyebrow">SERVICE <%= s.num %> — <%= s.en %></p>
+    <p class="lead-p"><%= s.lead %></p>
+  </div>
+</section>
+<section class="sec">
+  <div class="wrap two">
+    <div><h2 class="mincho big"><%= s.overviewTitle %></h2><p class="eyebrow">OVERVIEW — サービス概要</p></div>
+    <div>
+      <p class="lead mincho"><%= s.overviewLead %></p>
+      <p><%= s.overviewBody %></p>
+      <a class="btn btn-flame" href="/contact/?type=inquiry"><%= s.cta %> <i>→</i></a>
+    </div>
+  </div>
+</section>
+<section class="sec alt">
+  <div class="wrap">
+    <p class="eyebrow"><%= s.featuresLabel %></p>
+    <h2 class="mincho big"><%= s.featuresTitle %></h2>
+    <div class="cards4">
+      <% s.features.forEach(function(f, i){ %>
+      <div class="card"><span class="ico"><%= f[0] %></span><span class="num">(0<%= i+1 %>)</span><h3><%= f[1] %></h3><p><%= f[2] %></p></div>
+      <% }) %>
+    </div>
+  </div>
+</section>
+<section class="sec">
+  <div class="wrap">
+    <p class="eyebrow"><%= s.scopeLabel %></p>
+    <h2 class="mincho big"><%= s.scopeTitle %></h2>
+    <ol class="steps">
+      <% s.steps.forEach(function(st, i){ %><li><b>0<%= i+1 %></b><div><h3><%= st[0] %></h3><p><%= st[1] %></p></div></li><% }) %>
+    </ol>
+  </div>
+</section>
+<% if (s.roles) { %>
+<section class="sec alt">
+  <div class="wrap">
+    <p class="eyebrow"><%= s.roles.label %></p>
+    <h2 class="mincho big"><%= s.roles.title %></h2>
+    <div class="roles"><% s.roles.items.forEach(function(r){ %><div><b><%= r[0] %></b><span><%= r[1] %></span></div><% }) %></div>
+  </div>
+</section>
+<% } %>
+<% if (s.stats) { %>
+<section class="sec dark-sec">
+  <div class="wrap">
+    <p class="eyebrow light">ACHIEVEMENT — 実績</p>
+    <h2 class="mincho big wh"><%= s.statsTitle %></h2>
+    <div class="stats on-dark">
+      <% s.stats.forEach(function(st){ %><div class="stat"><b><% if (/^\d+$/.test(st[0])) { %><span data-count="<%= st[0] %>">0</span><% } else { %><%= st[0] %><% } %><%= st[1] %></b><p><%= st[2] %></p></div><% }) %>
+    </div>
+  </div>
+</section>
+<% } %>
+<div class="marquee"><div class="track"><span><%= s.marquee %></span><span><%= s.marquee %></span><span><%= s.marquee %></span></div></div>
+<% if (s.plans) { %>
+<section class="sec">
+  <div class="wrap">
+    <p class="eyebrow">PLANS — 提供パッケージ</p>
+    <h2 class="mincho big"><%= s.plans.title %></h2>
+    <p class="lead-p"><%= s.plans.lead %></p>
+    <div class="cards3">
+      <% s.plans.items.forEach(function(p){ %>
+      <div class="card plan"><h3><%= p[0] %></h3><small class="en"><%= p[1] %></small>
+        <ul><% p[2].forEach(function(li){ %><li><%= li %></li><% }) %></ul>
+        <a class="link-arrow" href="/contact/?type=inquiry">相談する <i>→</i></a></div>
+      <% }) %>
+    </div>
+  </div>
+</section>
+<% } %>
+<section class="sec alt">
+  <div class="wrap narrow">
+    <p class="eyebrow">FAQ — よくあるご質問</p>
+    <h2 class="mincho big">よくあるご質問。</h2>
+    <div class="faq">
+      <% s.faq.forEach(function(f){ %><details><summary><b>Q</b><%= f[0] %></summary><p><%= f[1] %></p></details><% }) %>
+    </div>
+  </div>
+</section>
+<section class="sec">
+  <div class="wrap">
+    <p class="eyebrow">RELATED — 関連サービス</p>
+    <h2 class="mincho big"><%= s.relatedTitle %></h2>
+    <div class="cards2">
+      <% s.related.forEach(function(k){ var r = C.services[k]; %>
+      <a class="card svc" href="<%= r.path %>"><span class="num">(<%= r.num %>)</span><h3><%= r.name %> <small><%= r.short %></small></h3><p><%= C.relatedDesc[k] %></p><i class="arr">→</i></a>
+      <% }) %>
+    </div>
+  </div>
+</section>
+<% var ctaTitle = s.contact[0], ctaLead = s.contact[1], ctaWord = s.tag; %>
+<%- include('../partials/cta', {ctaTitle, ctaLead, ctaWord}) %>
+<%- include('../partials/foot') %>

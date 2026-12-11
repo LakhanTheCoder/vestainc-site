@@ -1,0 +1,41 @@
+<%- include('../partials/head') %>
+<section class="page-hero">
+  <div class="wrap">
+    <h1 class="mincho big">お問い合わせ<br><span class="fl">資料請求</span></h1>
+    <p class="eyebrow">CONTACT — お問い合わせ</p>
+    <p class="lead-p">資料請求やECに関するご相談から、採用に関するお問い合わせまで。お気軽にご連絡ください。</p>
+  </div>
+</section>
+<section class="sec">
+  <div class="wrap two contact-grid">
+    <aside>
+      <p class="eyebrow">CONTACT FORM</p>
+      <h2 class="mincho big">お問い合わせ<br>フォーム</h2>
+      <p class="lead mincho">確かな経験で確かな<br>ソリューションを提供します。</p>
+      <p>資料請求やECに関するご相談から、<br>採用に関するお問い合わせまでお気軽にご連絡ください。</p>
+      <div class="tel-box"><span>TEL</span><a href="tel:0363873629"><%= TEL %></a><small>営業時間 10:00 — 19:00（平日）</small></div>
+    </aside>
+    <div>
+      <% if (sent) { %><div class="alert ok" id="sentMsg">送信ありがとうございました。内容を受け付けました（ローカルデモのため、メールは送信されず data/submissions.json に保存されます）。</div><% } %>
+      <div class="alert err" id="errBox" <%- errors.length ? '' : 'hidden' %>><ul id="errList"><% errors.forEach(function(e){ %><li><%= e %></li><% }) %></ul></div>
+      <form class="form" id="contactForm" method="post" action="/contact" novalidate>
+        <p class="hint">内容を確認後、【送信】ボタンを押して下さい。</p>
+        <div class="hp" aria-hidden="true"><label>Leave blank <input type="text" name="website" tabindex="-1" autocomplete="off"></label></div>
+        <label><span>貴社名<small>※個人の場合は不要</small></span><input type="text" name="company" value="<%= values.company || '' %>" autocomplete="organization"></label>
+        <label><span>お名前<em>必須</em></span><input type="text" name="name" required value="<%= values.name || '' %>" autocomplete="name"></label>
+        <label><span>お名前（ふりがな）<em>必須</em></span><input type="text" name="kana" required value="<%= values.kana || '' %>"></label>
+        <label><span>TEL<em>必須</em></span><input type="tel" name="tel" required value="<%= values.tel || '' %>" autocomplete="tel"></label>
+        <label><span>メールアドレス<em>必須</em></span><input type="email" name="email" required value="<%= values.email || '' %>" autocomplete="email"></label>
+        <fieldset><legend>お問合せ種別<em>必須</em></legend>
+          <label class="radio"><input type="radio" name="type" value="inquiry" <%= type === 'inquiry' ? 'checked' : '' %>> お問い合わせ</label>
+          <label class="radio"><input type="radio" name="type" value="document" <%= type === 'document' ? 'checked' : '' %>> 資料請求</label>
+          <label class="radio"><input type="radio" name="type" value="recruit" <%= type === 'recruit' ? 'checked' : '' %>> 採用に関するお問い合わせ</label>
+        </fieldset>
+        <label><span>お問い合わせ内容<em>必須</em></span><textarea name="message" rows="7" required><%= values.message || '' %></textarea></label>
+        <label class="radio agree"><input type="checkbox" name="agree" value="1" required> <a href="/privacy/" target="_blank">プライバシーポリシー</a>に同意する<em>必須</em></label>
+        <button class="btn btn-flame" type="submit">送信する <i>→</i></button>
+      </form>
+    </div>
+  </div>
+</section>
+<%- include('../partials/foot') %>

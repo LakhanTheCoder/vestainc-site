@@ -1,0 +1,52 @@
+<%- include('../partials/head') %>
+<section class="hero ai-hero">
+  <div class="hero-glow"></div><div class="hero-glow g2"></div>
+  <div class="wrap hero-inner two">
+    <div>
+      <p class="eyebrow light">AI-DRIVEN DEVELOPMENT — VESTA ENGINEERING</p>
+      <h1 class="hero-title">次世代の速度で、<br><span class="fl">最高品質</span>を届ける</h1>
+      <p class="hero-sub">コードエージェントとの協働、テストの自動化。ヴェスタはAI駆動開発をいち早く取り入れ、開発のスピードと品質を最高水準で両立させています。</p>
+      <div class="btns"><a class="btn btn-flame" href="/contact/">開発のご相談 <i>→</i></a><a class="btn btn-ghost-w" href="#approach">取り組みを見る ↓</a></div>
+    </div>
+    <div class="terminal" aria-hidden="true">
+      <div class="t-bar"><i></i><i></i><i></i><span>vesta — agent session</span></div>
+      <pre><span class="d">$</span> claude code --task "shopify custom app"
+<span class="g">✓</span> spec parsed · 12 requirements
+<span class="g">✓</span> implementing 8 files…
+<span class="g">✓</span> playwright e2e: 24 passed
+<span class="g">✓</span> AI review: no blocking issues
+<span class="f">▸</span> ready for human review<span class="cur">_</span></pre>
+    </div>
+  </div>
+</section>
+<div class="marquee dark"><div class="track"><% for (var i=0;i<3;i++){ %><span>CODE AGENT ● TEST AUTOMATION ● AI REVIEW ● NEXT-GEN DEVELOPMENT ●</span><% } %></div></div>
+<section class="sec" id="approach">
+  <div class="wrap">
+    <p class="eyebrow">OUR APPROACH — 取り組み</p>
+    <h2 class="mincho big">エージェントと、並走する開発。</h2>
+    <p class="lead-p">AIに任せる領域と、人が握る領域。その分業設計こそが、AI駆動開発の本質だと考えています。ヴェスタの開発現場で実際に運用している、4つの取り組みをご紹介します。</p>
+    <div class="cards4">
+      <% C.ai.approach.forEach(function(a, i){ %><div class="card"><span class="num">(0<%= i+1 %>)</span><h3><%= a[0] %></h3><p><%= a[1] %></p></div><% }) %>
+    </div>
+  </div>
+</section>
+<section class="sec alt">
+  <div class="wrap">
+    <p class="eyebrow">WORKFLOW — 人とAIの分業設計</p>
+    <h2 class="mincho big">どこをAIに任せ、どこを人が握るか。</h2>
+    <ol class="flow6">
+      <% C.ai.workflow.forEach(function(w, i){ %><li><span>STEP 0<%= i+1 %></span><b><%= w[0] %></b><em><%= w[1] %></em></li><% }) %>
+    </ol>
+  </div>
+</section>
+<section class="sec">
+  <div class="wrap">
+    <p class="eyebrow">STACK — 現場のツール</p>
+    <h2 class="mincho big">開発現場の、標準装備。</h2>
+    <div class="chips"><% C.ai.stack.forEach(function(t){ %><span><%= t %></span><% }) %></div>
+    <p class="note">※ プロジェクトの特性に応じて最適なツールを選定・組み合わせています。</p>
+  </div>
+</section>
+<% var ctaTitle = '貴社の開発にも<span class="fl">次世代の速度</span>を。', ctaLead = 'AI駆動開発の導入検討から、開発パートナーのご依頼まで。私たちが現場で磨いてきた開発スタイルを、そのまま貴社の力にします。', ctaWord = 'AI×VESTA'; %>
+<%- include('../partials/cta', {ctaTitle, ctaLead, ctaWord}) %>
+<%- include('../partials/foot') %>

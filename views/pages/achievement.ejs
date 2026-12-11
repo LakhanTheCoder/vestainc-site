@@ -1,0 +1,29 @@
+<%- include('../partials/head') %>
+<section class="page-hero">
+  <div class="wrap">
+    <h1 class="mincho big">導入実績</h1>
+    <p class="eyebrow">ACHIEVEMENT — 導入実績</p>
+    <p class="lead-p">ECサイト構築・EC運用支援・HRソリューションにおける、<br>ヴェスタの導入実績をご紹介します。</p>
+  </div>
+</section>
+<% C.achievement.forEach(function(g, gi){ %>
+<section class="sec <%= gi % 2 ? 'alt' : '' %>">
+  <div class="wrap">
+    <h2 class="cat-title"><%= g.cat %></h2>
+    <div class="logos">
+      <% g.items.forEach(function(it){ %>
+      <div class="logo-card">
+        <img src="/images/achievement/<%= it[0] %>.png" alt="<%= it[1] %>" loading="lazy">
+        <b><%= it[1] %></b>
+        <% if (it[2]) { %><span><%= it[2] %></span><% } %>
+        <% if (it[3]) { %><a class="link-arrow" href="<%= it[3] %>" target="_blank" rel="noopener">サイトはこちら <i>→</i></a><% } %>
+      </div>
+      <% }) %>
+    </div>
+    <% if (g.note) { %><p class="note">その他、非公開案件多数</p><% } %>
+  </div>
+</section>
+<% }) %>
+<% var ctaTitle = '貴社のECに、<span class="fl">次の</span>アップデートを。', ctaLead = '要件が固まる前のご相談でも構いません。<br>資料請求から、開発・運用・人材の課題まで——確かな経験で、確かなソリューションをご提案します。', ctaWord = 'ACHIEVEMENT'; %>
+<%- include('../partials/cta', {ctaTitle, ctaLead, ctaWord}) %>
+<%- include('../partials/foot') %>

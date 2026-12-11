@@ -1,0 +1,113 @@
+<%- include('../partials/head') %>
+<section class="hero">
+  <div class="hero-glow"></div><div class="hero-glow g2"></div>
+  <div class="wrap hero-inner">
+    <p class="eyebrow light">VESTA INC. — EC DEVELOPMENT / OPERATION / SES</p>
+    <h1 class="hero-title">人の暮らしを<br><span class="fl">アップデート</span>し、<br>より豊かな社会を実現する</h1>
+    <p class="hero-sub">ECサイトの開発・運用支援・SES。<br>0から100まで、事業の成長に火を入れ続ける<br>ワンストップパートナーです。</p>
+    <div class="btns">
+      <a class="btn btn-flame" href="/contact/?type=inquiry">お問い合わせ <i>→</i></a>
+      <a class="btn btn-ghost-w" href="/contact/?type=document">資料請求 <i>→</i></a>
+    </div>
+  </div>
+  <div class="scroll-cue">SCROLL</div>
+</section>
+<div class="marquee dark"><div class="track"><span>EC DEVELOPMENT ● OPERATION ● SES ● SHOPIFY SELECT PARTNER ●</span><span>EC DEVELOPMENT ● OPERATION ● SES ● SHOPIFY SELECT PARTNER ●</span><span>EC DEVELOPMENT ● OPERATION ● SES ● SHOPIFY SELECT PARTNER ●</span></div></div>
+
+<section class="sec philosophy">
+  <div class="wrap two">
+    <div>
+      <h2 class="mincho big">炉の<span class="fl">火</span>を、<br>絶やさない。</h2>
+    </div>
+    <div>
+      <p class="eyebrow">PHILOSOPHY — 社名の由来</p>
+      <p class="lead mincho">VESTAは、ローマ神話で<br>「炉とかまど」を司る女神の名。<br>家の中心で燃えつづける火を、<br>絶やさず守る存在です。</p>
+      <p>私たちもまた、事業の中心にあるEC——お客様とお店をつなぐ"炉"に火を灯し、燃やしつづけるパートナーでありたいと考えています。高い開発力と長年のEC運用で培ったノウハウで、人の暮らしをアップデートし、より豊かな社会を実現します。</p>
+      <a class="link-arrow" href="/company/">会社情報を見る <i>→</i></a>
+    </div>
+  </div>
+</section>
+
+<section class="sec service-sec">
+  <div class="wrap">
+    <p class="eyebrow">SERVICE — 事業内容</p>
+    <h2 class="mincho big">ECの<span class="fl">0から100</span>まで、<br>ワンストップで。</h2>
+    <p class="lead-p">立ち上げ・リプレイスの「0」から、運用・グロースの「100」まで。開発、運用支援、人材のすべてを一気通貫でご支援できるのが、ヴェスタの強みです。</p>
+    <div class="cards3">
+      <% ['service','construction','ses'].forEach(function(k){ var s = C.services[k]; %>
+      <a class="card svc" href="<%= s.path %>">
+        <span class="num">(<%= s.num %>)</span>
+        <h3><%= s.name %> <small><%= s.short %></small></h3>
+        <p><%= s.lead %></p>
+        <i class="arr">→</i>
+      </a>
+      <% }) %>
+    </div>
+  </div>
+</section>
+
+<section class="sec ai-sec">
+  <div class="wrap two">
+    <div>
+      <p class="eyebrow light">AI-DRIVEN DEVELOPMENT</p>
+      <h2 class="mincho big wh">開発を、<br>次世代の<span class="fl">速度</span>へ。</h2>
+      <p class="wh-p">Claude CodeやCursorといったコードエージェントとの協働、AIによるテスト自動化。ヴェスタはAI駆動開発をいち早く取り入れ、次世代の速度で最高品質の開発を実現しています。</p>
+      <a class="link-arrow light" href="/ai/">AI駆動開発の取り組みを見る <i>→</i></a>
+    </div>
+    <div class="terminal" aria-hidden="true">
+      <div class="t-bar"><i></i><i></i><i></i><span>vesta — agent session</span></div>
+      <pre><span class="d">$</span> claude code --task "shopify custom app"
+<span class="g">✓</span> spec parsed · 12 requirements
+<span class="g">✓</span> implementing 8 files…
+<span class="g">✓</span> playwright e2e: 24 passed
+<span class="g">✓</span> AI review: no blocking issues
+<span class="f">▸</span> ready for human review<span class="cur">_</span></pre>
+    </div>
+  </div>
+</section>
+
+<section class="sec achv-sec">
+  <div class="wrap">
+    <p class="eyebrow">ACHIEVEMENT — 実績と認定</p>
+    <h2 class="mincho big">数字が語る、<br>燃えつづけてきた証。</h2>
+    <div class="stats">
+      <div class="stat"><b><span data-count="2016">0</span></b><p>創業 — ECの現場とともに</p></div>
+      <div class="stat"><b><span data-count="500">0</span>件+</b><p>開発・支援実績</p></div>
+      <div class="stat"><b><span data-count="30">0</span>名</b><p>社員数 — 少数精鋭のプロフェッショナル</p></div>
+      <div class="stat"><b><span data-count="1">0</span>年</b><p>「Shopify SELECT Partner」公式認定</p></div>
+    </div>
+    <div class="badge-box">
+      <img src="/images/Shopify_Select_Partner_Badge.png" alt="Shopify SELECT Partner">
+      <div>
+        <h3 class="mincho">「Shopify SELECT Partner」公式認定企業</h3>
+        <p>実績・専門知識・クライアント満足度などの基準を満たした<br>パートナー企業のみに与えられる称号です。<br>サイト開発のみならず、パブリックアプリやカスタムアプリの開発・保守まで、<br>国内外で信頼される開発・運用支援体制を備えています。</p>
+        <a class="link-arrow" href="/achievement/">導入実績を見る <i>→</i></a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="sec news-sec">
+  <div class="wrap">
+    <p class="eyebrow">NEWS — お知らせ</p>
+    <h2 class="mincho big">最新情報</h2>
+    <ul class="news-list">
+      <% C.news.slice(0,4).forEach(function(n){ %>
+      <li><a href="/news/<%= n.slug %>/"><time><%= n.date %></time><span class="tag <%= n.cat.toLowerCase() %>"><%= n.cat %></span><span class="t"><%= n.title %></span><i>→</i></a></li>
+      <% }) %>
+    </ul>
+    <a class="link-arrow" href="/news/">すべてのお知らせ <i>→</i></a>
+  </div>
+</section>
+
+<section class="sec company-sec">
+  <div class="wrap">
+    <p class="eyebrow">COMPANY — 会社情報</p>
+    <h2 class="mincho big">会社概要</h2>
+    <%- include('../partials/infotable') %>
+    <a class="link-arrow" href="/company/">会社情報を見る <i>→</i></a>
+  </div>
+</section>
+<% var ctaTitle = '貴社のECに、<span class="fl">次の</span>アップデートを。', ctaLead = '要件が固まる前のご相談でも構いません。<br>資料請求から、開発・運用・人材の課題まで——<br>確かな経験で、確かなソリューションをご提案します。', ctaWord = 'VESTA'; %>
+<%- include('../partials/cta', {ctaTitle, ctaLead, ctaWord}) %>
+<%- include('../partials/foot') %>

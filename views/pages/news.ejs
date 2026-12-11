@@ -1,0 +1,21 @@
+<%- include('../partials/head') %>
+<section class="page-hero">
+  <div class="wrap">
+    <h1 class="mincho big">最新のお知らせ。</h1>
+    <p class="eyebrow">NEWS — お知らせ</p>
+    <p class="lead-p">ヴェスタ株式会社からのプレスリリース・お知らせをお届けします。</p>
+  </div>
+</section>
+<section class="sec">
+  <div class="wrap narrow">
+    <div class="filters" id="newsFilters"><button class="on" data-f="all">ALL</button><button data-f="press">PRESS</button><button data-f="info">INFO</button><button data-f="release">RELEASE</button></div>
+    <ul class="news-list" id="newsList">
+      <% C.news.forEach(function(n){ %>
+      <li data-cat="<%= n.cat.toLowerCase() %>"><a href="/news/<%= n.slug %>/"><time><%= n.date %></time><span class="tag <%= n.cat.toLowerCase() %>"><%= n.cat %></span><span class="t"><%= n.title %></span><i>→</i></a></li>
+      <% }) %>
+    </ul>
+  </div>
+</section>
+<% var ctaTitle = '取材・掲載のご依頼も。', ctaLead = 'サービスのご相談から、メディア・取材のお問い合わせまで、お気軽にご連絡ください。', ctaWord = 'NEWS'; %>
+<%- include('../partials/cta', {ctaTitle, ctaLead, ctaWord}) %>
+<%- include('../partials/foot') %>

@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title><%= pageTitle %></title>
+<meta name="description" content="ECサイトの開発・運用支援・SES。0から100まで、事業の成長に火を入れ続けるワンストップパートナーです。">
+<link rel="icon" href="/images/favicon.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Shippori+Mincho+B1:wght@600;700;800&family=Zen+Kaku+Gothic+New:wght@400;500;700&family=Space+Grotesk:wght@400;500&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="/css/style.css">
+</head>
+<body class="<%= bodyClass %>">
+<header class="site-header" id="siteHeader">
+  <a class="brand" href="/" aria-label="ヴェスタ株式会社 トップ"><img src="/images/logo-color.png" class="logo-c" alt="VESTA"><img src="/images/logo-white.png" class="logo-w" alt=""></a>
+  <nav class="gnav" id="gnav">
+    <a href="/" class="<%= active === '/' ? 'on' : '' %> only-sp">TOP</a>
+    <% nav.forEach(function(n){ %><a href="<%= n.href %>" class="<%= active === n.href ? 'on' : '' %>"><%= n.label %></a><% }) %>
+    <a href="/contact/" class="gnav-cta <%= active === '/contact/' ? 'on' : '' %>">お問い合わせ</a>
+  </nav>
+  <button class="burger" id="burger" aria-label="メニュー" aria-expanded="false"><span></span><span></span></button>
+</header>
+<main>
+<% if (crumbs && crumbs.length) { %>
+<div class="crumbs"><a href="/">HOME</a><% crumbs.forEach(function(c){ %><span>/</span><% if (c[1]) { %><a href="<%= c[1] %>"><%= c[0] %></a><% } else { %><em><%= c[0] %></em><% } %><% }) %></div>
+<% } %>

@@ -1,0 +1,6 @@
+<dl class="info">
+<% C.companyInfo.forEach(function(r){ %>
+  <div><dt><%- r[0].replace(/\n/g,'<br>') %></dt>
+  <dd><% r[1].split('\n').forEach(function(line){ %><% if (line === '@@PDF@@') { %><a class="pdf" href="/files/dispatch-law-disclosure.pdf" target="_blank" rel="noopener">労働者派遣法に基づく情報公開</a><% } else { %><%= line %><br><% } %><% }) %></dd></div>
+<% }) %>
+</dl>

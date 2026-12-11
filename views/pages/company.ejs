@@ -1,0 +1,81 @@
+<%- include('../partials/head') %>
+<section class="page-hero">
+  <div class="wrap">
+    <h1 class="mincho big">炉の<span class="fl">火</span>を、絶やさない<br>会社でありたい。</h1>
+    <p class="eyebrow">COMPANY — 会社情報</p>
+    <p class="lead-p">ヴェスタ株式会社は、ECサイトの開発・運用支援・SESを通じて、人の暮らしをアップデートし、より豊かな社会を実現します。</p>
+  </div>
+</section>
+<section class="sec">
+  <div class="wrap two">
+    <div><h2 class="mincho big">社名に込めた想い。</h2><p class="eyebrow">PHILOSOPHY — 私たちの原点</p></div>
+    <div>
+      <p class="lead mincho">VESTAは、ローマ神話で「炉とかまど」を司る女神の名。家の中心で燃えつづける火を、絶やさず守りつづける存在です。</p>
+      <p>私たちもまた、事業の中心にあるEC——お客様とお店をつなぐ"炉"に火を灯し、燃やしつづけるパートナーでありたいと考えています。高い開発力と長年のEC運用で培ったノウハウで、人の暮らしをアップデートし、より豊かな社会を実現します。</p>
+      <p>立ち上げの「0」から、運用・グロースの「100」まで。事業の成長に寄り添い、その火を一緒に育てていく。それが、ヴェスタの在り方です。</p>
+    </div>
+  </div>
+</section>
+<section class="sec alt">
+  <div class="wrap">
+    <p class="eyebrow">VALUES — 大切にしていること</p>
+    <h2 class="mincho big">火を、三つの約束で守る。</h2>
+    <div class="cards3">
+      <% [['伴','01','BE YOUR BEST PARTNERの精神を持つ','お客様にとっての最良のパートナーであること。立ち上げて終わりではなく、運用・改善まで伴走し、事業の火を絶やさず燃やしつづけます。'],
+          ['挑','02','変化を恐れず果敢に挑戦する','技術もノウハウも、止まれば冷めていく。Shopifyをはじめとする最新の知見を学び、変化を恐れず新しいことへ果敢に挑みつづけます。'],
+          ['結','03','チームだから出せる最大の成果を追求する','火は分けても減りません。一人ではなくチームで知見を持ち寄り、掛け合わせることで、最大の成果をお客様へお届けします。']].forEach(function(v){ %>
+      <div class="card value"><span class="kanji"><%= v[0] %></span><span class="num">(<%= v[1] %>)</span><h3><%= v[2] %></h3><p><%= v[3] %></p></div>
+      <% }) %>
+    </div>
+  </div>
+</section>
+<section class="sec">
+  <div class="wrap">
+    <p class="eyebrow">OVERVIEW — 会社概要</p>
+    <h2 class="mincho big">会社概要</h2>
+    <p class="lead-p">少数精鋭のプロフェッショナル集団として、東京・池尻大橋を拠点に活動しています。</p>
+    <%- include('../partials/infotable') %>
+  </div>
+</section>
+<section class="sec alt">
+  <div class="wrap">
+    <p class="eyebrow">LEADERSHIP — 経営陣</p>
+    <h2 class="mincho big">火を守る、人。</h2>
+    <div class="people">
+      <figure><img src="/images/takeru_kudo.jpg" alt="工藤 武尊"><figcaption><b>工藤 武尊</b><span>CEO / 代表取締役 社長</span></figcaption></figure>
+      <figure><img src="/images/toshiya_hirai.jpg" alt="平井 寿弥"><figcaption><b>平井 寿弥</b><span>DIRECTOR / 取締役</span></figcaption></figure>
+      <figure class="team"><img src="/images/vesta_team.jpg" alt="少数精鋭のチーム"><figcaption><b>少数精鋭のチーム</b><span>DEVELOPMENT &amp; OPERATION</span></figcaption></figure>
+    </div>
+  </div>
+</section>
+<section class="sec">
+  <div class="wrap">
+    <p class="eyebrow">HISTORY — 沿革</p>
+    <h2 class="mincho big">燃えつづけてきた、<br>歩み。</h2>
+    <ol class="timeline">
+      <% [['2016','創業','ECの現場とともに、ヴェスタの火が灯る。'],['2018.03','ヴェスタ株式会社 設立','ECサイト構築・運用を軸に事業を本格化。'],['2025.10','Shopify SELECT Partner 公式認定','実績・専門知識・クライアント満足度の基準を満たし、上位パートナーに認定。'],['2025.11','労働者派遣事業許可 取得','SES・人材領域でのご支援体制を強化。'],['2025.12','サービスサイト公開','開発・運用・SESの3事業を発信する拠点を開設。'],['2026.01','業務提携を開始','株式会社ハイブリッドテクノロジーズとの業務提携を発表。']].forEach(function(h){ %>
+      <li><time><%= h[0] %></time><div><b><%= h[1] %></b><p><%= h[2] %></p></div></li>
+      <% }) %>
+    </ol>
+    <div class="stats">
+      <div class="stat"><b><span data-count="2016">0</span></b><p>創業</p></div>
+      <div class="stat"><b><span data-count="500">0</span>件+</b><p>開発・支援実績</p></div>
+      <div class="stat"><b><span data-count="30">0</span>名</b><p>社員数</p></div>
+      <div class="stat"><b><span data-count="4">0</span>事業</b><p>開発 / 運用 / SES / 人材</p></div>
+    </div>
+  </div>
+</section>
+<section class="sec alt">
+  <div class="wrap two">
+    <div><p class="eyebrow">ACCESS — 所在地</p><h2 class="mincho big">アクセス</h2></div>
+    <dl class="info compact">
+      <div><dt>住所</dt><dd>〒153-0044<br>東京都目黒区大橋二丁目16番23号<br>セントヒルズ池尻6階</dd></div>
+      <div><dt>最寄駅</dt><dd>東急田園都市線「池尻大橋駅」北口 徒歩5分</dd></div>
+      <div><dt>TEL</dt><dd><%= TEL %>(平日 10:00 - 19:00)</dd></div>
+      <div><dt></dt><dd><a class="link-arrow" target="_blank" rel="noopener" href="https://maps.google.com/?q=セントヒルズ池尻">Googleマップで開く <i>→</i></a></dd></div>
+    </dl>
+  </div>
+</section>
+<% var ctaTitle = '私たちと、<span class="fl">火</span>を育てませんか。', ctaLead = '要件が固まる前のご相談でも構いません。確かな経験で、確かなソリューションをご提案します。', ctaWord = 'COMPANY'; %>
+<%- include('../partials/cta', {ctaTitle, ctaLead, ctaWord}) %>
+<%- include('../partials/foot') %>

@@ -1,0 +1,5 @@
+node_modules/
+server.log
+data/submissions.json
+.env
+screenshot-home.png

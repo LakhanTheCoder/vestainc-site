@@ -1,0 +1,69 @@
+<%- include('../partials/head') %>
+<section class="page-hero">
+  <div class="wrap">
+    <h1 class="mincho big">火を灯す仲間を、<br><span class="fl">募集しています。</span></h1>
+    <p class="eyebrow">RECRUIT — 採用情報</p>
+    <p class="lead-p">事業の中心にあるECに火を灯し、燃やしつづける。その手応えを、一緒に味わう人を探しています。</p>
+    <a class="btn btn-flame" href="https://hrmos.co/pages/vesta/jobs" target="_blank" rel="noopener">募集職種を見る <i>→</i></a>
+  </div>
+</section>
+<section class="sec">
+  <div class="wrap two">
+    <div><h2 class="mincho big">少数精鋭で、<br>深く関わる。</h2><p class="eyebrow">WHY VESTA — ヴェスタで働くこと</p></div>
+    <div>
+      <p class="lead mincho">分業して一部だけを担うのではなく、開発から運用まで、事業の成長そのものに深く関われる環境です。</p>
+      <p>私たちは30名ほどの少数精鋭。だからこそ、一人ひとりの仕事が事業に直結します。Shopify SELECT Partnerとしての確かな技術環境のなかで、上流から手を動かし、お客様の事業が伸びていく瞬間に立ち会える。火を灯し、育てる手応えが、ここにはあります。</p>
+    </div>
+  </div>
+</section>
+<section class="sec alt">
+  <div class="wrap">
+    <p class="eyebrow">POSITIONS — 募集職種</p>
+    <h2 class="mincho big">あなたの火を、<br>どこで燃やす?</h2>
+    <div class="cards3">
+      <% C.recruit.positions.forEach(function(p, i){ %>
+      <a class="card svc" href="<%= p[4] %>" target="_blank" rel="noopener"><span class="num">(0<%= i+1 %>)</span><h3><%= p[0] %> <small><%= p[1] %></small></h3>
+        <div class="chips sm"><% p[2].forEach(function(t){ %><span><%= t %></span><% }) %></div><p><%= p[3] %></p><i class="arr">→</i></a>
+      <% }) %>
+    </div>
+  </div>
+</section>
+<section class="sec">
+  <div class="wrap">
+    <p class="eyebrow">CULTURE — 働く環境</p>
+    <h2 class="mincho big">火を、分かち合う文化。</h2>
+    <div class="cards4">
+      <% C.recruit.culture.forEach(function(c){ %><div class="card"><span class="ico"><%= c[0] %></span><h3><%= c[1] %></h3><p><%= c[2] %></p></div><% }) %>
+    </div>
+  </div>
+</section>
+<section class="sec alt">
+  <div class="wrap">
+    <p class="eyebrow">STORIES — 社員ストーリー</p>
+    <h2 class="mincho big">火を、育てる人たち。</h2>
+    <div class="cards2">
+      <% C.recruit.stories.forEach(function(s){ %>
+      <blockquote class="card story"><span class="eyebrow"><%= s[0] %></span><h3 class="mincho"><%- s[1].replace(/\n/g,'<br>') %></h3><p><%= s[2] %></p><cite><%= s[3] %></cite></blockquote>
+      <% }) %>
+    </div>
+    <p><a class="link-arrow" href="https://note.com/cute_jacana597" target="_blank" rel="noopener">社員インタビューを見る <i>→</i></a></p>
+  </div>
+</section>
+<section class="sec">
+  <div class="wrap">
+    <p class="eyebrow">FLOW — 応募の流れ</p>
+    <h2 class="mincho big">応募から入社まで。</h2>
+    <ol class="steps"><% C.recruit.flow.forEach(function(st, i){ %><li><b>0<%= i+1 %></b><div><h3><%= st[0] %></h3><p><%= st[1] %></p></div></li><% }) %></ol>
+  </div>
+</section>
+<section class="cta-band">
+  <div class="cta-word" aria-hidden="true">RECRUIT</div>
+  <div class="wrap">
+    <p class="eyebrow">ENTRY — 応募する</p>
+    <h2 class="cta-title">この火を、<span class="fl">一緒に</span>育てよう。</h2>
+    <p class="cta-lead">カジュアル面談も歓迎です。まずは話を聞いてみたい、という方もお待ちしています。</p>
+    <div class="btns"><a class="btn btn-flame" href="https://hrmos.co/pages/vesta/jobs" target="_blank" rel="noopener">応募する <i>→</i></a><a class="btn btn-ghost-w" href="/contact/?type=recruit">カジュアル面談 <i>→</i></a></div>
+    <p class="cta-tel">VESTA INC. — RECRUIT</p>
+  </div>
+</section>
+<%- include('../partials/foot') %>

@@ -1,0 +1,17 @@
+<%- include('../partials/head') %>
+<article class="sec news-article">
+  <div class="wrap narrow">
+    <div class="meta"><time><%= n.date %></time><span class="tag <%= n.cat.toLowerCase() %>"><%= n.cat %></span></div>
+    <h1 class="mincho"><%= n.title %></h1>
+    <p class="eyebrow">NEWS — <%= n.cat %></p>
+    <div class="body">
+      <% n.body.forEach(function(p){ %><p><%= p %></p><% }) %>
+      <% if (n.link) { %><p><a class="inline" href="<%= n.link.href %>" <%- /^http/.test(n.link.href) ? 'target="_blank" rel="noopener"' : '' %>><%= n.link.label %></a></p><% } %>
+      <% if (n.image) { %><p><img class="badge-img" src="<%= n.image %>" alt="Shopify SELECT Partner"></p><% } %>
+    </div>
+    <a class="link-arrow" href="/news/">お知らせ一覧へ <i>→</i></a>
+  </div>
+</article>
+<% var ctaTitle = '取材・掲載のご依頼も。', ctaLead = 'サービスのご相談から、メディア・取材のお問い合わせまで、お気軽にご連絡ください。', ctaWord = 'NEWS'; %>
+<%- include('../partials/cta', {ctaTitle, ctaLead, ctaWord}) %>
+<%- include('../partials/foot') %>
